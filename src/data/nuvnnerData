@@ -1,0 +1,122 @@
+export const PROFILE = {
+  brand: "Nuvnner",
+  creator: "Jaime Vega",
+  role: "Ingeniero Civil Industrial • Analista BI & Desarrollador Web",
+  email: "jaime.vegah@outlook.com",
+  github: "https://github.com/Drokko-Dev",
+  linkedin: "https://www.linkedin.com/in/jaime-andrés-vega-hernández-106087232/",
+};
+
+export const PROJECTS = [
+  // --- APLICACIONES WEB ---
+  {
+    id: "agenda",
+    category: "app",
+    title: "Nuvnner Agenda",
+    domain: "agenda.nuvnner.app",
+    status: "En evolución",
+    description:
+      "Sistema de reservas, disponibilidad horaria y administración de citas entre profesionales y clientes.",
+    stack: ["React", "API REST", "SQL", "Auth"],
+    liveUrl: "https://nuvnner.app",
+    demoAccess: {
+      note: "Puedes ingresar con esta cuenta de prueba para revisar el panel sin crear un usuario nuevo.",
+      email: "demo@nuvnner.app",
+      password: "Demo2026!",
+    },
+  },
+  {
+    id: "gym",
+    category: "app",
+    title: "Nuvnner Gym",
+    domain: "gym.nuvnner.app",
+    status: "Uso personal",
+    description:
+      "Plataforma para entrenadores y alumnos orientada a planificar rutinas, registrar cargas y seguir progreso físico.",
+    stack: ["Full-Stack", "Roles", "PostgreSQL"],
+    liveUrl: "https://gym.nuvnner.app",
+    demoAccess: {
+      note: "El registro abierto está deshabilitado aquí. Usa estas credenciales de invitado para explorar la app.",
+      email: "invitado@nuvnner.app",
+      password: "GymDemo2026!",
+    },
+  },
+  {
+    id: "gastos",
+    category: "app",
+    title: "Gastos Hogar",
+    domain: "gastos.nuvnner.app",
+    status: "Beta abierta",
+    description:
+      "Control colaborativo de gastos domésticos. Creas un código de grupo y los integrantes registran movimientos compartidos.",
+    stack: ["Web App", "Códigos de grupo", "Finanzas"],
+    liveUrl: "https://gastos-hogar-umber.vercel.app/",
+    demoAccess: null,
+  },
+  {
+    id: "anime",
+    category: "app",
+    title: "MyRankAnime",
+    domain: "anime.nuvnner.app",
+    status: "Beta abierta",
+    description:
+      "Registro personal de series vistas con sistema de calificación, estadísticas y progresión por niveles.",
+    stack: ["Frontend", "Gamificación", "API"],
+    liveUrl: "https://my-anime-rank.vercel.app/login",
+    demoAccess: null,
+  },
+
+  // --- SITIOS WEB ---
+  {
+    id: "duoss",
+    category: "web",
+    title: "Duoss — Lámparas 3D",
+    domain: "duoss.nuvnner.app",
+    status: "Publicado · Demo",
+    description:
+      "Landing page y catálogo digital para marca de iluminación impresa en 3D.",
+    stack: ["Landing Page", "Catálogo"],
+    liveUrl: "https://duoss.vercel.app/",
+    demoAccess: null,
+  },
+  {
+    id: "kine",
+    category: "web",
+    title: "Kinesiología & Rehabilitación",
+    domain: "kine.nuvnner.app",
+    status: "Publicado · Demo",
+    description:
+      "Sitio informativo para servicios clínicos, especialidades y contacto directo con pacientes.",
+    stack: ["Web Profesional", "Responsive"],
+    liveUrl: "https://kinebrunetex.vercel.app/",
+    demoAccess: null,
+  },
+  {
+    id: "barberia",
+    category: "web",
+    title: "Barbería",
+    domain: "barberia.nuvnner.app",
+    status: "En producción",
+    description:
+      "Página comercial con detalle de servicios, ubicación y acceso directo a reserva de horas.",
+    stack: ["Landing Page", "UI"],
+    liveUrl: "https://emmanuelbarbershop.cl/",
+    demoAccess: null,
+  },
+  {
+    id: "matrimonio",
+    category: "web",
+    title: "Invitación de Matrimonio",
+    domain: "boda.nuvnner.app",
+    status: "Evento · Demo",
+    description:
+      "Invitación web interactiva con cronograma, mapa del lugar y confirmación de asistencia.",
+    stack: ["Web Interactiva", "A medida"],
+    liveUrl: "https://boda.nuvnner.app",
+    demoAccess: null,
+  },
+];
+
+// Cuando sumes colaboradores en el futuro, agrégalos aquí:
+// { name: "Nombre Apellido", role: "Diseño UI / Frontend" }
+export const COLLABORATORS = [];
