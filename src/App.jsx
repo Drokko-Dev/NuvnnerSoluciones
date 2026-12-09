@@ -144,9 +144,16 @@ export default function App() {
           <div className="flex items-center gap-3">
             <a
               href="#"
-              className="font-mono text-sm font-medium tracking-tight text-white"
+              className="group inline-flex items-center gap-2.5 font-mono text-sm font-medium tracking-tight text-white"
             >
-              {PROFILE.brand}
+              <div className="h-8 w-8 shrink-0 overflow-hidden rounded-md">
+                <img
+                  src="/logo-nuvnner.jpeg"
+                  alt="Nuvnner"
+                  className="h-full w-full scale-[1.75] object-cover object-center mix-blend-lighten transition-transform duration-200 group-hover:scale-[1.85]"
+                />
+              </div>
+              <span>{PROFILE.brand}</span>
             </a>
             <span className="hidden text-zinc-700 sm:inline">/</span>
             <span className="hidden text-xs text-zinc-500 sm:inline">
@@ -401,7 +408,7 @@ export default function App() {
         </section>
       </main>
 
-     {/* FOOTER SOBRIO */}
+      {/* FOOTER SOBRIO */}
       <footer className="border-t border-zinc-800/80 py-10">
         <div className="mx-auto flex max-w-4xl items-center justify-between px-6 text-xs text-zinc-500">
           <p>
