@@ -110,7 +110,7 @@ export const PROJECTS = [
     domain: "boda.nuvnner.app",
     status: "Evento · Demo",
     description:
-      "Invitación web interactiva con cronograma, mapa del lugar y confirmación de asistencia.",
+      "Invitación web interactiva con cronograma, mapa del lugar y confirmación de asistencia con google sheets.",
     stack: ["Web Interactiva", "A medida"],
     liveUrl: "https://boda.nuvnner.app",
     demoAccess: null,
